@@ -4,9 +4,9 @@
     "net10.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.303, )",
-        "resolved": "3.0.303",
-        "contentHash": "IBcDi9Gq15J7F7Akw/KCVrxMsms13e7rgA6ssVhoqn+3BWDvCg3RAhzPMK8foJapDMgz5tG4cDHO/JImrnn1cw=="
+        "requested": "[3.0.350, )",
+        "resolved": "3.0.350",
+        "contentHash": "xd14HPiNBikAFcP7s+fTHmg7Vb0THaaXRi0uApcJScPbgNZwPPes8ZjX+IuwteBwOxJBUNsvJSSFyZ2WuZ2B2g=="
       },
       "Microsoft.Z3": {
         "type": "Direct",
@@ -38,14 +38,14 @@
       "equiv.core": {
         "type": "Project",
         "dependencies": {
-          "Sarif.Sdk": "[5.8.0, )"
+          "Sarif.Sdk": "[5.10.0, )"
         }
       },
       "Sarif.Sdk": {
         "type": "CentralTransitive",
-        "requested": "[5.8.0, )",
-        "resolved": "5.8.0",
-        "contentHash": "7twZQxftcjxGvz2sQ9DysTdMFAm0PWGYzHibN+O25TenFDtJtCWxKLTzoWtX+jXx7biFh9+QzOqh3WwEJtSu8A==",
+        "requested": "[5.10.0, )",
+        "resolved": "5.10.0",
+        "contentHash": "l1O/nlIOK80NbqsCb2agRVc+SOn8aKQ7qRbDQIN/y875xrfgu/z1tJDdpUb9YM/hAr5JCYRl4YEGOfmVzE9RMw==",
         "dependencies": {
           "Microsoft.Diagnostics.Tracing.EventRegister": "1.1.28",
           "Microsoft.Diagnostics.Tracing.TraceEvent": "3.1.3",
