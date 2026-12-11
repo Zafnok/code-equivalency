@@ -4,9 +4,9 @@
     "net10.0": {
       "Meziantou.Analyzer": {
         "type": "Direct",
-        "requested": "[3.0.303, )",
-        "resolved": "3.0.303",
-        "contentHash": "IBcDi9Gq15J7F7Akw/KCVrxMsms13e7rgA6ssVhoqn+3BWDvCg3RAhzPMK8foJapDMgz5tG4cDHO/JImrnn1cw=="
+        "requested": "[3.0.350, )",
+        "resolved": "3.0.350",
+        "contentHash": "xd14HPiNBikAFcP7s+fTHmg7Vb0THaaXRi0uApcJScPbgNZwPPes8ZjX+IuwteBwOxJBUNsvJSSFyZ2WuZ2B2g=="
       },
       "MinVer": {
         "type": "Direct",
