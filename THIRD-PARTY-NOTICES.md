@@ -146,6 +146,6 @@ These are development dependencies (tests, analyzers, local tools). They are nev
 | Component | Version | Licence |
 |---|---|---|
 | Microsoft.AspNet.WebApi.Core | 5.3.0 | MS .NET Library EULA |
-| Microsoft.AspNetCore.Mvc.Core | 2.3.13 | Apache-2.0 |
+| Microsoft.AspNetCore.Mvc.Core | 2.3.15 | Apache-2.0 |
 | System.Management | 4.7.0 | MIT |
 
